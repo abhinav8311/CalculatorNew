@@ -35,3 +35,4 @@ A simple, attractive calculator with full arithmetic operations, decimal support
 - `10 ÷ 2 =` → 5
 
 ## merge conflict (assignment specific)
+"conflict created by feature b"git add README.md
